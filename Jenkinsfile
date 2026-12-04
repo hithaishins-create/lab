@@ -27,4 +27,4 @@ pipeline {
                bat "docker push ${REGISTRY}/${IMAGE_NAME}:latest"
             }
           }
- }
+   }
